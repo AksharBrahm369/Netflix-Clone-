@@ -1,0 +1,119 @@
+.player{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.player img{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    cursor: pointer;
+}
+
+.player iframe{
+    border-radius: 10px;
+}
+
+.player_info{
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+    width: 90%;
+}
+
+
+/* added from gpt */
+
+
+/* ---------------------- */
+/* 🔹 Extra Responsive Layer (Player Section) */
+/* ---------------------- */
+
+/* Tablets (portrait & landscape) */
+@media (min-width: 501px) and (max-width: 1024px) {
+  .player {
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .player iframe {
+    width: 90%;
+    height: 480px;
+  }
+
+  .player_info {
+    width: 90%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .player img {
+    width: 45px;
+  }
+}
+
+/* Small phones (<500px) */
+@media (max-width: 500px) {
+  .player {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .player iframe {
+    width: 95%;
+    height: 220px;
+    border-radius: 6px;
+  }
+
+  .player img {
+    top: 15px;
+    left: 15px;
+    width: 35px;
+  }
+
+  .player_info {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 12px;
+    text-align: center;
+  }
+}
+
+/* Extra-small phones (<350px) */
+@media (max-width: 350px) {
+  .player iframe {
+    width: 96%;
+    height: 200px;
+  }
+
+  .player img {
+    width: 30px;
+  }
+
+  .player_info {
+    gap: 8px;
+  }
+}
+
+/* Large screens (Full HD and above) */
+@media (min-width: 1440px) {
+  .player iframe {
+    width: 70%;
+    height: 700px;
+  }
+
+  .player img {
+    width: 55px;
+  }
+
+  .player_info {
+    width: 70%;
+  }
+}
